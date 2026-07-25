@@ -1,5 +1,7 @@
 # hello-claude
 
+[![CI](https://github.com/vottie/hello-claude/actions/workflows/ci.yml/badge.svg)](https://github.com/vottie/hello-claude/actions/workflows/ci.yml)
+
 A simple "Hello, World!" example in Python.
 
 ## Files
