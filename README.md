@@ -1,0 +1,30 @@
+# hello-claude
+
+A simple "Hello, World!" example in Python.
+
+## Files
+
+- `hello.py` — `HelloWorld` class with a `greet(name)` method.
+- `main.py` — entry point; parses CLI arguments and calls `HelloWorld.greet`.
+- `test_hello.py` — runs `main.py` as a subprocess and checks its output.
+
+## Usage
+
+```bash
+python3 main.py
+python3 main.py --name Claude
+python3 main.py --name Claude --log-level DEBUG
+```
+
+### Options
+
+| Option | Default | Description |
+| --- | --- | --- |
+| `--name` | `World` | Name to greet |
+| `--log-level` | `WARNING` | Logging level (`DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`) |
+
+## Test
+
+```bash
+python3 test_hello.py
+```
