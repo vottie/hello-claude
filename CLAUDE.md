@@ -32,3 +32,8 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 ## CI
 
 `.github/workflows/ci.yml` が `main` への push / PR で ruff の lint・フォーマットチェックと `tests/test_hello.py` を実行する。
+
+## Issue / PR テンプレート
+
+- `.github/ISSUE_TEMPLATE/` に bug report / feature request テンプレートあり（blank issue は無効化済み）
+- `.github/PULL_REQUEST_TEMPLATE.md` を PR 作成時に使う
