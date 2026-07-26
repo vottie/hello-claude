@@ -17,4 +17,4 @@ jobs:
       - run: pip install ruff
       - run: ruff check .
       - run: ruff format --check .
-      - run: python3 test_hello.py
+      - run: python3 tests/test_hello.py

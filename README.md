@@ -6,16 +6,16 @@ A simple "Hello, World!" example in Python.
 
 ## Files
 
-- `hello.py` — `HelloWorld` class with a `greet(name)` method.
-- `main.py` — entry point; parses CLI arguments and calls `HelloWorld.greet`.
-- `test_hello.py` — runs `main.py` as a subprocess and checks its output.
+- `src/hello.py` — `HelloWorld` class with a `greet(name)` method.
+- `src/main.py` — entry point; parses CLI arguments and calls `HelloWorld.greet`.
+- `tests/test_hello.py` — runs `src/main.py` as a subprocess and checks its output.
 
 ## Usage
 
 ```bash
-python3 main.py
-python3 main.py --name Claude
-python3 main.py --name Claude --log-level DEBUG
+python3 src/main.py
+python3 src/main.py --name Claude
+python3 src/main.py --name Claude --log-level DEBUG
 ```
 
 ### Options
@@ -28,5 +28,5 @@ python3 main.py --name Claude --log-level DEBUG
 ## Test
 
 ```bash
-python3 test_hello.py
+python3 tests/test_hello.py
 ```
