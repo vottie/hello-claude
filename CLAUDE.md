@@ -42,3 +42,7 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 ## pre-commit
 
 `.pre-commit-config.yaml` で、commit 時に ruff（lint・format）、push 時に `tests/test_hello.py` を自動実行する。CI はこれと独立して同じチェックを行う最終防衛ライン。
+
+## Dependabot
+
+`.github/dependabot.yml` が GitHub Actions のバージョンを週次でチェックし、更新があれば PR を自動作成する。
