@@ -15,6 +15,7 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 - テスト: `python3 tests/test_hello.py`
 - Lint: `ruff check .`
 - フォーマットチェック: `ruff format --check .`
+- pre-commit セットアップ（初回のみ）: `pip install pre-commit && pre-commit install`（`.pre-commit-config.yaml` の `default_install_hook_types` により pre-commit/pre-push 両方のフックが入る）
 
 ## 開発フロー
 
@@ -37,3 +38,7 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 
 - `.github/ISSUE_TEMPLATE/` に bug report / feature request テンプレートあり（blank issue は無効化済み）
 - `.github/PULL_REQUEST_TEMPLATE.md` を PR 作成時に使う
+
+## pre-commit
+
+`.pre-commit-config.yaml` で、commit 時に ruff（lint・format）、push 時に `tests/test_hello.py` を自動実行する。CI はこれと独立して同じチェックを行う最終防衛ライン。
