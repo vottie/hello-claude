@@ -4,13 +4,15 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 
 ## プロジェクト構成
 
+`tests` のみフォルダ分割し、実行コードはリポジトリ直下に置く方針（`src` は作らない）。パッケージ化（setuptools 等での pip インストール可能化）もしない。
+
 - `hello.py` — `HelloWorld` クラス（`greet(name)`）
 - `main.py` — エントリーポイント。argparse でオプション解析、logging でログ出力
-- `test_hello.py` — `main.py` をサブプロセス実行して標準出力を検証
+- `tests/test_hello.py` — `main.py` をサブプロセス実行して標準出力を検証
 
 ## コマンド
 
-- テスト: `python3 test_hello.py`
+- テスト: `python3 tests/test_hello.py`
 - Lint: `ruff check .`
 - フォーマットチェック: `ruff format --check .`
 
@@ -29,4 +31,4 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 
 ## CI
 
-`.github/workflows/ci.yml` が `main` への push / PR で ruff の lint・フォーマットチェックと `test_hello.py` を実行する。
+`.github/workflows/ci.yml` が `main` への push / PR で ruff の lint・フォーマットチェックと `tests/test_hello.py` を実行する。
