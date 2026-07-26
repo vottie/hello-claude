@@ -30,3 +30,12 @@ python3 main.py --name Claude --log-level DEBUG
 ```bash
 python3 tests/test_hello.py
 ```
+
+## Development setup
+
+```bash
+pip install pre-commit
+pre-commit install
+```
+
+This runs `ruff check`/`ruff format` on commit and the test suite on push.
