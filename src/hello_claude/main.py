@@ -1,7 +1,7 @@
 import argparse
 import logging
 
-from hello import HelloWorld
+from hello_claude.hello import HelloWorld
 
 
 def parse_args():

@@ -4,7 +4,7 @@ import sys
 
 def test_hello_output():
     result = subprocess.run(
-        [sys.executable, "main.py"],
+        [sys.executable, "-m", "hello_claude.main"],
         capture_output=True,
         text=True,
         check=True,

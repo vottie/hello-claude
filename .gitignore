@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .claude/
 CLAUDE.local.md
+*.egg-info/
+.ruff_cache/

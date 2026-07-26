@@ -4,13 +4,16 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 
 ## プロジェクト構成
 
-- `hello.py` — `HelloWorld` クラス（`greet(name)`）
-- `main.py` — エントリーポイント。argparse でオプション解析、logging でログ出力
-- `test_hello.py` — `main.py` をサブプロセス実行して標準出力を検証
+`src` レイアウト。パッケージ名は `hello_claude`（setuptools, `pyproject.toml` で管理）。
+
+- `src/hello_claude/hello.py` — `HelloWorld` クラス（`greet(name)`）
+- `src/hello_claude/main.py` — エントリーポイント。argparse でオプション解析、logging でログ出力
+- `tests/test_hello.py` — パッケージをサブプロセス実行（`python -m hello_claude.main`）して標準出力を検証
 
 ## コマンド
 
-- テスト: `python3 test_hello.py`
+- セットアップ: `pip install -e .`
+- テスト: `python3 tests/test_hello.py`
 - Lint: `ruff check .`
 - フォーマットチェック: `ruff format --check .`
 
