@@ -4,11 +4,11 @@ Claude + GitHub での開発フローを練習するためのプロジェクト�
 
 ## プロジェクト構成
 
-`src` / `tests` にフォルダ分割。パッケージ化（setuptools 等での pip インストール可能化）はしない方針。
+`tests` のみフォルダ分割し、実行コードはリポジトリ直下に置く方針（`src` は作らない）。パッケージ化（setuptools 等での pip インストール可能化）もしない。
 
-- `src/hello.py` — `HelloWorld` クラス（`greet(name)`）
-- `src/main.py` — エントリーポイント。argparse でオプション解析、logging でログ出力。`hello.py` と同じディレクトリにあるため `from hello import HelloWorld` がそのまま解決する
-- `tests/test_hello.py` — `src/main.py` をサブプロセス実行して標準出力を検証
+- `hello.py` — `HelloWorld` クラス（`greet(name)`）
+- `main.py` — エントリーポイント。argparse でオプション解析、logging でログ出力
+- `tests/test_hello.py` — `main.py` をサブプロセス実行して標準出力を検証
 
 ## コマンド
 
