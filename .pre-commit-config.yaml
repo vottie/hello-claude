@@ -10,9 +10,15 @@ repos:
 
   - repo: local
     hooks:
-      - id: tests
-        name: run tests
+      - id: unit-tests
+        name: run unit tests
         entry: python3 tests/test_hello.py
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
+      - id: system-tests
+        name: run system tests
+        entry: python3 tests/test_api.py
         language: system
         pass_filenames: false
         stages: [pre-push]
